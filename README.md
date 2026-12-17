@@ -22,8 +22,3 @@ This repository contains the C solutions for the Data Structures assignment.
 | `14_sliding_window_maximum.c` | Sliding Window Maximum |
 | `15_longest_subarray.c` | Longest Continuous Subarray With Absolute Difference Within Limit |
 
-## Notes
-
-- The numbering follows the supplied assignment PDF; Question 5 is absent and Question 8 appears twice.
-- These are independent C function solutions written in an online-judge style. They are not all standalone programs with `main()`.
-- Linked-list and binary-tree questions use the corresponding `struct ListNode` or `struct TreeNode` definitions in each file.
